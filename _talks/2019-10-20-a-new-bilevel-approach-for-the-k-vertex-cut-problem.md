@@ -9,4 +9,4 @@ date: 2019-10-20
 location: "Seattle, Washington, US"
 ---
 
-This talk was part of [INFORMS Annual Meeting](http://meetings2.informs.org/wordpress/seattle2019/).
+This talk was part of [INFORMS Annual Meeting](https://web.archive.org/web/20191019071307/http://meetings2.informs.org:80/wordpress/seattle2019/).

@@ -9,4 +9,4 @@ date: 2014-05-21
 location: "San Diego, CA"
 ---
 
-This talk was part of [SIAM Conference on Optimization](http://www.siam.org/meetings/op14/).
+This talk was part of [SIAM Conference on Optimization](https://web.archive.org/web/20140621022723/http://www.siam.org:80/meetings/op14/).

@@ -9,4 +9,4 @@ date: 2012-04-17
 location: "Athens, Greece"
 ---
 
-This talk was part of [2nd International Symposium on Combinatorial Optimization (ISCO 2012)](http://isco12.cs.aueb.gr/).
+This talk was part of [2nd International Symposium on Combinatorial Optimization (ISCO 2012)](https://web.archive.org/web/20120414040555/http://isco12.cs.aueb.gr:80/).

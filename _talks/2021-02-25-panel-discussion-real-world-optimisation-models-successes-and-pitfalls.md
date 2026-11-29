@@ -8,4 +8,4 @@ venue: "Beale Lecture, The OR Society"
 date: 2021-02-25
 ---
 
-This talk was part of [Beale Lecture, The OR Society](https://www.theorsociety.com/events/beale-lecture/) and more information can be found [here](https://youtu.be/jBQCOSKL1ho?t=1780)
+This talk was part of [Beale Lecture, The OR Society](https://web.archive.org/web/20210227031449/https://www.theorsociety.com/events/beale-lecture/) and more information can be found [here](https://youtu.be/jBQCOSKL1ho?t=1780)

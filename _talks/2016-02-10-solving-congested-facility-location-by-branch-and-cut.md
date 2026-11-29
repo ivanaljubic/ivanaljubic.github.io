@@ -9,4 +9,4 @@ date: 2016-02-10
 location: "Compiegne, France"
 ---
 
-This talk was part of [ROADEF](http://roadef2016.utc.fr/papers/235/).
+This talk was part of [ROADEF](https://web.archive.org/web/20180809223346/http://roadef2016.utc.fr:80/papers/235/).

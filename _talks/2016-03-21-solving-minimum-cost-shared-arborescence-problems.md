@@ -9,4 +9,4 @@ date: 2016-03-21
 location: "Boca Raton, FL, USA"
 ---
 
-This talk was part of [INFORMS Telecommunications Conference](https://sites.psu.edu/informstelecom2016/).
+This talk was part of [INFORMS Telecommunications Conference](https://web.archive.org/web/20160610043054/https://sites.psu.edu/informstelecom2016/).

@@ -9,4 +9,4 @@ date: 2012-04-26
 location: "TU Dortmund"
 ---
 
-This talk was part of [Kolloquium Optimierung und Operations Research](http://www.wiso.tu-dortmund.de/wiso/de/forschung/oor/index.shtml).
+This talk was part of [Kolloquium Optimierung und Operations Research](https://web.archive.org/web/20120516084324/http://www.wiso.tu-dortmund.de:80/wiso/de/forschung/oor/index.shtml).

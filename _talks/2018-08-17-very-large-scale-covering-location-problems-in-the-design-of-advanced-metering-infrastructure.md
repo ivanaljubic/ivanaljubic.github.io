@@ -9,4 +9,4 @@ date: 2018-08-17
 location: " Montreal, Canada"
 ---
 
-This talk was part of [GERAD Seminar](https://www.gerad.ca/en/events/1608).
+This talk was part of [GERAD Seminar](https://web.archive.org/web/20190717072422/https://www.gerad.ca/en/events/1608).

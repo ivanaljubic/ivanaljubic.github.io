@@ -9,4 +9,4 @@ date: 2009-01-11
 location: "Aussois, France"
 ---
 
-This talk was part of [13th Combinatorial Optimization Workshop](http://makalu.informatik.uni-heidelberg.de/).
+This talk was part of 13th Combinatorial Optimization Workshop.

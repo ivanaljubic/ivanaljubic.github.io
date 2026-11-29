@@ -9,4 +9,4 @@ date: 2020-10-20
 location: "Online"
 ---
 
-This talk was part of [15th INFORMS Telecommunications and Network Analytics Conference](http://informs_tnac2020.zib.de).
+This talk was part of [15th INFORMS Telecommunications and Network Analytics Conference](https://web.archive.org/web/20220531110832/http://informs_tnac2020.zib.de/).

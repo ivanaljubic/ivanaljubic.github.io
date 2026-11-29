@@ -9,4 +9,4 @@ date: 2016-06-13
 location: "Aruba"
 ---
 
-This talk was part of [TRISTAN 2016](http://tristan-symposium.org/).
+This talk was part of [TRISTAN 2016](https://web.archive.org/web/20160609012459/http://tristan-symposium.org:80/).

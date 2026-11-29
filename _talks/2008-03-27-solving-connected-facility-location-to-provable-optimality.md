@@ -9,4 +9,4 @@ date: 2008-03-27
 location: "University of Maryland, College Park, Washington DC Area"
 ---
 
-This talk was part of [Ninth INFORMS Telecommunications Conference](http://telecom.section.informs.org/conference08/).
+This talk was part of Ninth INFORMS Telecommunications Conference.

@@ -10,7 +10,6 @@ keywords:
   - Benders Decomposition
   - Column Generation
   - Exact & Heuristic Methods
-  - Fairness in Optimization
 redirect_from:
   - /about/
   - /about.html

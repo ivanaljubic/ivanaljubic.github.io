@@ -9,4 +9,4 @@ date: 2016-07-05
 location: "Poznan, Poland"
 ---
 
-This talk was part of [EURO 2016](http://www.euro2016.poznan.pl/).
+This talk was part of [EURO 2016](https://web.archive.org/web/20160707110514/http://www.euro2016.poznan.pl:80/).

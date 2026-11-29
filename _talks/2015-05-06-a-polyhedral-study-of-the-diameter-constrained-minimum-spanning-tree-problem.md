@@ -9,4 +9,4 @@ date: 2015-05-06
 location: "Center of Mathematical Modeling, Santiago, Chile"
 ---
 
-This talk was part of [Seminario conjunto ACGO y Matemáticas Discretas](http://www.cmm.uchile.cl/?p=24042).
+This talk was part of [Seminario conjunto ACGO y Matemáticas Discretas](https://web.archive.org/web/20200806093844/http://www.cmm.uchile.cl/?p=24042).

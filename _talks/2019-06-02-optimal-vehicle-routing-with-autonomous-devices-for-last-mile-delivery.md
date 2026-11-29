@@ -9,4 +9,4 @@ date: 2019-06-02
 location: "Seville, Spain"
 ---
 
-This talk was part of [VeRoLog - Workshop of the EURO Working Group on Vehicle Routing and Logistics optimization](https://verolog2019.sciencesconf.org/browse/speaker?authorid=369995).
+This talk was part of [VeRoLog - Workshop of the EURO Working Group on Vehicle Routing and Logistics optimization](https://web.archive.org/web/20200803212835/https://verolog2019.sciencesconf.org/browse/speaker?authorid=369995).

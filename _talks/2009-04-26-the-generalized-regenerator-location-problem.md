@@ -9,4 +9,4 @@ date: 2009-04-26
 location: "Pisa, Italy"
 ---
 
-This talk was part of [International Network Optimization Conference (INOC)](http://www.di.unipi.it/INOC2009/).
+This talk was part of [International Network Optimization Conference (INOC)](https://web.archive.org/web/20090427163348/http://www.di.unipi.it:80/INOC2009/).

@@ -9,4 +9,4 @@ date: 2007-03-19
 location: "University of Vienna, Austria"
 ---
 
-This talk was part of [ISDS-Kolloquium](http://www.oegor.at/isdskoll/).
+This talk was part of [ISDS-Kolloquium](https://web.archive.org/web/20050831145213/http://www.oegor.at:80/isdskoll/).

@@ -9,4 +9,4 @@ date: 2018-07-09
 location: "Valencia, Spain"
 ---
 
-This talk was part of [EURO 2018](http://euro2018valencia.com/).
+This talk was part of [EURO 2018](https://web.archive.org/web/20180710041514/http://euro2018valencia.com:80/).

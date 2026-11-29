@@ -20,6 +20,20 @@ I am always happy to hear from strong candidates interested in exact methods for
 - **Alberto Torrejón**, WU Vienna (since 2026)
 - **Quentin Schau**, ESSEC Business School (since 2026)
 
+## Visiting PhD Students
+
+| Year | Name | Home institution | Hosted at |
+|---|---|---|---|
+| 2027 | Julius Hoffmann | Karlsruhe Institute of Technology, Germany | WU Vienna |
+| 2025 – 2026 | Yan-Ru Wang | Beijing Institute of Technology, China | ESSEC Business School |
+| 2025 | Francesca Giancola | Sapienza University of Rome, Italy | ESSEC Business School |
+| 2025 | Alberto Torrejón | University of Seville, Spain | ESSEC Business School |
+| 2023 | Giulia Caselli | University of Modena and Reggio Emilia, Italy | ESSEC Business School |
+| 2023 | Alice Calamita | Sapienza University of Rome, Italy | ESSEC Business School |
+| 2023 | Nicolás Zerega | University of Cádiz, Spain | ESSEC Business School |
+| 2022 | Domenico Serra | University of Salerno, Italy | ESSEC Business School |
+| 2022 | Carmine Sorgente | University of Salerno, Italy | ESSEC Business School |
+
 ## Former PhD Students
 
 | Year | Name | Institution | Awards |

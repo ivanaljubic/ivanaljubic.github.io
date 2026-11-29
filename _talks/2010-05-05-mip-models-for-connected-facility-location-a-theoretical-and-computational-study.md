@@ -9,4 +9,4 @@ date: 2010-05-05
 location: "Montreal, Canada"
 ---
 
-This talk was part of [The 10th INFORMS Telecommunications Conference](https://symposia.cirrelt.ca/Informs-Telecom2010/).
+This talk was part of The 10th INFORMS Telecommunications Conference.

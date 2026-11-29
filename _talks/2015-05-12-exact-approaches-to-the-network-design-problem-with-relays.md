@@ -9,4 +9,4 @@ date: 2015-05-12
 location: "Laboratoire d'informatique de Paris Nord, Paris"
 ---
 
-This talk was part of [Séminaires de l'équipe AOC](https://lipn.univ-paris13.fr/fr/aoc/seminaires).
+This talk was part of [Séminaires de l'équipe AOC](https://web.archive.org/web/20160607213624/http://lipn.univ-paris13.fr:80/fr/aoc/seminaires).

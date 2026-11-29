@@ -9,6 +9,6 @@ date: 2022-11-30
 location: "EDF Lab Paris-Saclay, Palaiseau"
 ---
 
-This talk was part of [PGMODays 2022](https://www.fondation-hadamard.fr/fr/la-fmjh-soutient/recherche/home/pgmo-days/).
+This talk was part of [PGMODays 2022](https://www.fondation-hadamard.fr/fr/articles/2023/01/12/pgmodays-2022/).
 
 The slides are available [here]({{site.url}}/docs/slides/PGMOdays.pdf)

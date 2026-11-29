@@ -8,4 +8,4 @@ venue: "SIAM Conference on Optimization (OP21)"
 date: 2021-07-20
 ---
 
-This talk was part of [SIAM Conference on Optimization (OP21)](https://www.siam.org/conferences/cm/program/invited-presentations/op21-invited-presentations) and more information can be found [here](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=72554)
+This talk was part of [SIAM Conference on Optimization (OP21)](https://www.siam.org/conferences-events/past-event-archive/op21/) and more information can be found [here](https://web.archive.org/web/20210720111218/https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=72554)

@@ -9,4 +9,4 @@ date: 2012-03-15
 location: "Boca Raton, FL"
 ---
 
-This talk was part of [ The 11th INFORMS Telecommunications Conference](http://www.informs.org/Community/Conferences/2012-INFORMS-Telecommunications-Conference).
+This talk was part of [ The 11th INFORMS Telecommunications Conference](https://web.archive.org/web/20120314132528/http://www.informs.org/Community/Conferences/2012-INFORMS-Telecommunications-Conference).

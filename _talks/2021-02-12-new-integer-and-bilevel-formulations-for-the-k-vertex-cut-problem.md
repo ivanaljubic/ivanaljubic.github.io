@@ -8,4 +8,4 @@ venue: "5th AIRO Young Workshop"
 date: 2021-02-12
 ---
 
-This talk was part of [5th AIRO Young Workshop](http://opslab.dieti.unina.it/index.php/en/laboratory?id=59) and more information can be found [here](https://www.youtube.com/watch?v=LXjE8PWxaPQ&feature=youtu.be)
+This talk was part of [5th AIRO Young Workshop](https://opslab.dieti.unina.it/index.php/en/airo-phds-2021-5ayw) and more information can be found [here](https://www.youtube.com/watch?v=LXjE8PWxaPQ&feature=youtu.be)

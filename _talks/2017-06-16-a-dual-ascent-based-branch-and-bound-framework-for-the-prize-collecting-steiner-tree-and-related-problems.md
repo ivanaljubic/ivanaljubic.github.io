@@ -9,4 +9,4 @@ date: 2017-06-16
 location: "University Paris 13, France"
 ---
 
-This talk was part of [Journées Polyèdres et Optimisation Combinatoire JPOC10](http://www.lamsade.dauphine.fr/~poc/jpoc10/programme.html).
+This talk was part of [Journées Polyèdres et Optimisation Combinatoire JPOC10](https://web.archive.org/web/20170617012930/http://www.lamsade.dauphine.fr:80/~poc/jpoc10/programme.html).

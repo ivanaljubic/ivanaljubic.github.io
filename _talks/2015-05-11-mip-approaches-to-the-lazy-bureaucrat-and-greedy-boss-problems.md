@@ -9,4 +9,4 @@ date: 2015-05-11
 location: "University Paris Dauphine, Paris"
 ---
 
-This talk was part of [Séminaire Pôle 2 Optimisation Combinatoire](http://www.lamsade.dauphine.fr/spip.php?article544).
+This talk was part of [Séminaire Pôle 2 Optimisation Combinatoire](https://web.archive.org/web/20170925101740/http://www.lamsade.dauphine.fr:80/spip.php?article544).

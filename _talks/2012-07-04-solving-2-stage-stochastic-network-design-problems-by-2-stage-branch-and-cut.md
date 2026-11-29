@@ -9,4 +9,4 @@ date: 2012-07-04
 location: "Universidade de Lisboa"
 ---
 
-This talk was part of [Seminarios CIO](http://cio.fc.ul.pt/home.do).
+This talk was part of [Seminarios CIO](https://web.archive.org/web/20120710141009/http://cio.fc.ul.pt:80/home.do).

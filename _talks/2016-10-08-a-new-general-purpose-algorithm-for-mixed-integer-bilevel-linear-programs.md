@@ -9,4 +9,4 @@ date: 2016-10-08
 location: "Université Pierre et Marie Curie, Paris"
 ---
 
-This talk was part of [15ème séminaire du groupe POC - Combinatorial Bi-level optimization](http://www.lamsade.dauphine.fr/~poc/poc/?q=node/50).
+This talk was part of 15ème séminaire du groupe POC - Combinatorial Bi-level optimization.
