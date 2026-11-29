@@ -2,30 +2,30 @@
 title: "Solving the simple plant location problem by genetic algorithm"
 collection: publications
 type: journal
-author: "Jozef Kratica, Dusan Tosic, Vladimir Filipovic, Ivana Ljubić"
+author: "J. Kratica, D. Tošić, V. Filipović, I. Ljubić"
 permalink: /publication/2001-01-01-solving-the-simple-plant-location-problem-by-genetic-algorithm
-date: 2001-01-01
-venue: "RAIRO Oper. Res. 35(1): 127-142"
+date: 2001-12-30
+venue: "RAIRO - Operations Research 35(1): 127–142"
+doi: "10.1051/ro:2001107"
 ---
 
-### Bibtex:
+[View paper (DOI)](https://doi.org/10.1051/ro:2001107)
 
+[BibTeX](/files/bibtex/Kratica2001solving.bib)
+
+### BibTeX
+
+{% raw %}
 ```
-@article{DBLP:journals/rairo/KraticaTFL01,
-  author    = {Jozef Kratica and
-               Dusan Tosic and
-               Vladimir Filipovic and
-               Ivana Ljubic},
+@article{Kratica2001solving,
+  author    = {Kratica, Jozef and To{\v{s}}i{\'c}, Du{\v{s}}an and Filipovi{\'c}, Vladimir and Ljubi\'c, Ivana},
   title     = {Solving the simple plant location problem by genetic algorithm},
-  journal   = { {RAIRO} Oper. Res.},
+  journal   = {RAIRO - Operations Research},
   volume    = {35},
   number    = {1},
   pages     = {127--142},
   year      = {2001},
-  url       = {https://doi.org/10.1051/ro:2001107},
-  doi       = {10.1051/ro:2001107},
-  timestamp = {Wed, 02 Sep 2020 13:28:50 +0200},
-  biburl    = {https://dblp.org/rec/journals/rairo/KraticaTFL01.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  doi       = {10.1051/ro:2001107}
 }
 ```
+{% endraw %}

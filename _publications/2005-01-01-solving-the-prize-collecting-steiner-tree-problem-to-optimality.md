@@ -1,41 +1,29 @@
 ---
-title: "Solving the prize-collecting Steiner tree problem to optimality"
+title: "Solving the prize-collecting steiner tree problem to optimality"
 collection: publications
 type: refereedconf
-author: "I. Ljubić, R. Weiskircher, U. Pferschy, G. Klau, P. Mutzel, and M. Fischetti"
+author: "I. Ljubić, R. Weiskircher, U. Pferschy, G. W. Klau, P. Mutzel, M. Fischetti"
 permalink: /publication/2005-01-01-solving-the-prize-collecting-steiner-tree-problem-to-optimality
-date: 2005-01-01
-venue: "ALENEX, SIAM, pp. 68-76, 2005. ISBN 0-89871-596-2"
-paperurl: "http://www.siam.org/meetings/alenex05/papers/06iljubic.pdf"
+date: 2005-12-30
+venue: "Seventh Workshop on Algorithm Engineering and Experiments (ALENEX 2005), pp. 68–76"
 ---
 
-More details about the conference can be found [here](http://www.siam.org/meetings/alenex05)
+[here](http://www.siam.org/meetings/alenex05)
 
 [View paper here](http://www.siam.org/meetings/alenex05/papers/06iljubic.pdf)
 
-### Bibtex:
+[BibTeX](/files/bibtex/Ljubic2005solving.bib)
 
+### BibTeX
+
+{% raw %}
 ```
-@inproceedings{DBLP:conf/alenex/LjubicWPKMF05,
-  author    = {Ivana Ljubic and
-               Ren{\'{e}} Weiskircher and
-               Ulrich Pferschy and
-               Gunnar W. Klau and
-               Petra Mutzel and
-               Matteo Fischetti},
-  editor    = {Camil Demetrescu and
-               Robert Sedgewick and
-               Roberto Tamassia},
-  title     = {Solving the Prize-Collecting Steiner Tree Problem to Optimality},
-  booktitle = {Proceedings of the Seventh Workshop on Algorithm Engineering and Experiments
-               and the Second Workshop on Analytic Algorithmics and Combinatorics,
-               {ALENEX} /ANALCO 2005, Vancouver, BC, Canada, 22 January 2005},
+@inproceedings{Ljubic2005solving,
+  author    = {Ljubi\'c, Ivana and Weiskircher, Ren{\'e} and Pferschy, Ulrich and Klau, Gunnar W. and Mutzel, Petra and Fischetti, Matteo},
+  title     = {Solving the prize-collecting steiner tree problem to optimality},
+  booktitle = {Seventh Workshop on Algorithm Engineering and Experiments (ALENEX 2005)},
   pages     = {68--76},
-  publisher = {{SIAM}},
-  year      = {2005},
-  url       = {http://www.siam.org/meetings/alenex05/papers/06iljubic.pdf},
-  timestamp = {Tue, 30 Jan 2007 13:47:28 +0100},
-  biburl    = {https://dblp.org/rec/conf/alenex/LjubicWPKMF05.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  year      = {2005}
 }
 ```
+{% endraw %}

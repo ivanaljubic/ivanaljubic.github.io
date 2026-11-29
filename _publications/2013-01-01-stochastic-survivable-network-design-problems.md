@@ -1,34 +1,31 @@
 ---
-title: "Stochastic Survivable Network Design Problems"
+title: "Stochastic survivable network design problems"
 collection: publications
 type: refereedconf
 author: "I. Ljubić, P. Mutzel, B. Zey"
 permalink: /publication/2013-01-01-stochastic-survivable-network-design-problems
-date: 2013-01-01
-venue: "INOC 2013, Volume 41 of Electronic Notes in Discrete Mathematics, pp. 245-252"
-paperurl: "http://www.sciencedirect.com/science/article/pii/S1571065313001029"
+date: 2013-12-22
+venue: "International Network Optimization Conference (INOC 2013), Electronic Notes in Discrete Mathematics 41, pp. 245–252"
 ---
 
 [View paper here](http://www.sciencedirect.com/science/article/pii/S1571065313001029)
 
 [Download paper here](http://ls11-www.cs.uni-dortmund.de/_media/techreports/tr12-03.pdf)
 
-### Bibtex:
+[BibTeX](/files/bibtex/Ljubic2013stochastic.bib)
 
+### BibTeX
+
+{% raw %}
 ```
-@article{DBLP:journals/endm/LjubicMZ13,
-  author    = {Ivana Ljubic and
-               Petra Mutzel and
-               Bernd Zey},
-  title     = {Stochastic Survivable Network Design Problems},
-  journal   = {Electron. Notes Discret. Math.},
+@inproceedings{Ljubic2013stochastic,
+  author    = {Ljubi\'c, Ivana and Mutzel, Petra and Zey, Bernd},
+  title     = {Stochastic survivable network design problems},
+  booktitle = {International Network Optimization Conference (INOC 2013)},
+  series    = {Electronic Notes in Discrete Mathematics},
   volume    = {41},
   pages     = {245--252},
-  year      = {2013},
-  url       = {https://doi.org/10.1016/j.endm.2013.05.099},
-  doi       = {10.1016/j.endm.2013.05.099},
-  timestamp = {Thu, 20 Feb 2020 15:45:32 +0100},
-  biburl    = {https://dblp.org/rec/journals/endm/LjubicMZ13.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  year      = {2013}
 }
 ```
+{% endraw %}

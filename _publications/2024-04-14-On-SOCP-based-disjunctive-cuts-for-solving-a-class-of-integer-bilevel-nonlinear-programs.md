@@ -4,26 +4,31 @@ collection: publications
 type: journal
 author: "E. Gaar, J. Lee, I. Ljubić, M. Sinnl, K. Tanınmış"
 permalink: /publication/2024-04-14-On-SOCP-based-disjunctive-cuts-for-solving-a-class-of-integer-bilevel-nonlinear-programs
-date: 2024-04-14
-venue: "Mathematical Programming 206:91-124"
-paperurl: "https://link.springer.com/article/10.1007/s10107-023-01965-1"
+date: 2024-12-20
+venue: "Mathematical Programming 206(1-2): 91–124"
+paperurl: "https://arxiv.org/abs/2207.05014"
+doi: "10.1007/s10107-023-01965-1"
 ---
 
-[View paper here](https://doi.org/10.1007/s10107-023-01965-1)
+[View paper (DOI)](https://doi.org/10.1007/s10107-023-01965-1)
 
-[Download paper here](https://arxiv.org/abs/2207.05014)
+[Preprint](https://arxiv.org/abs/2207.05014)
 
-### Bibtex:
+[BibTeX](/files/bibtex/Gaar2024on.bib)
 
+### BibTeX
+
+{% raw %}
 ```
-@article{DBLP:journals/msom/FardLP22,
-  author    = {E. Gaar and J. Lee and I. Ljubi\'c and M. Sinnl and K. Tanınmış},
-  title     = {On {SOCP}-based disjunctive cuts for solving a class of integer bilevel nonlinear programs},
+@article{Gaar2024on,
+  author    = {Gaar, Elisabeth and Lee, Jon and Ljubi\'c, Ivana and Sinnl, Markus and Tan{\i}nm{\i}{\c{s}}, K{\"u}bra},
+  title     = {On SOCP-based disjunctive cuts for solving a class of integer bilevel nonlinear programs},
   journal   = {Mathematical Programming},
   volume    = {206},
-  number    = {},
-  pages     = {91-124},
+  number    = {1-2},
+  pages     = {91--124},
   year      = {2024},
-  doi       = {https://doi.org/10.1007/s10107-023-01965-1}
+  doi       = {10.1007/s10107-023-01965-1}
 }
 ```
+{% endraw %}

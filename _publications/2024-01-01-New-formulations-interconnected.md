@@ -4,26 +4,28 @@ collection: publications
 type: journal
 author: "Y. Kuzbakov, I. Ljubić"
 permalink: /publication/2024-01-01-New-formulations-interconnected
-date: 2024-01-01
-venue: "European Journal of Operational Research 314(1): 51-65"
-paperurl: "https://doi.org/10.1016/j.ejor.2023.09.030"
+date: 2024-12-23
+venue: "European Journal of Operational Research 314(1): 51–65"
+doi: "10.1016/j.ejor.2023.09.030"
 ---
 
-[View paper here](https://doi.org/10.1016/j.ejor.2023.09.030)
+[View paper (DOI)](https://doi.org/10.1016/j.ejor.2023.09.030)
 
-[Download paper here](/docs/publications/InterconnectedFacilities.pdf)
+[BibTeX](/files/bibtex/Kuzbakov2024new.bib)
 
-### Bibtex:
+### BibTeX
 
+{% raw %}
 ```
-@article{KUZBAKOV202451,
-title = {New formulations for two location problems with interconnected facilities},
-journal = {European Journal of Operational Research},
-volume = {314},
-number = {1},
-pages = {51-65},
-year = {2024},
-doi = {https://doi.org/10.1016/j.ejor.2023.09.030},
-author = {Yerlan Kuzbakov and Ivana Ljubi\'c}
+@article{Kuzbakov2024new,
+  author    = {Kuzbakov, Yerlan and Ljubi\'c, Ivana},
+  title     = {New formulations for two location problems with interconnected facilities},
+  journal   = {European Journal of Operational Research},
+  volume    = {314},
+  number    = {1},
+  pages     = {51--65},
+  year      = {2024},
+  doi       = {10.1016/j.ejor.2023.09.030}
 }
 ```
+{% endraw %}

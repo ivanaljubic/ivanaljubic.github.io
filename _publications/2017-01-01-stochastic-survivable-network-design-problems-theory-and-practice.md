@@ -1,35 +1,31 @@
 ---
-title: "Stochastic Survivable Network Design Problems: Theory and Practice"
+title: "Stochastic survivable network design problems: Theory and practice"
 collection: publications
 type: journal
 author: "I. Ljubić, P. Mutzel, B. Zey"
 permalink: /publication/2017-01-01-stochastic-survivable-network-design-problems:-theory-and-practice
-date: 2017-01-01
-venue: "Eur. J. Oper. Res. 256(2): 333-348"
-paperurl: "http://dx.doi.org/10.1016/j.ejor.2016.06.048"
+date: 2017-12-24
+venue: "European Journal of Operational Research 256(2): 333–348"
+doi: "10.1016/j.ejor.2016.06.048"
 ---
 
-[View paper here](http://dx.doi.org/10.1016/j.ejor.2016.06.048)
+[View paper (DOI)](https://doi.org/10.1016/j.ejor.2016.06.048)
 
-[Download paper here]({{site.url}}/docs/publications/TechReport_SSNDP.pdf)
+[BibTeX](/files/bibtex/Ljubic2017stochastic.bib)
 
-### Bibtex:
+### BibTeX
 
+{% raw %}
 ```
-@article{DBLP:journals/eor/LjubicMZ17,
-  author    = {Ivana Ljubic and
-               Petra Mutzel and
-               Bernd Zey},
+@article{Ljubic2017stochastic,
+  author    = {Ljubi\'c, Ivana and Mutzel, Petra and Zey, Bernd},
   title     = {Stochastic survivable network design problems: Theory and practice},
-  journal   = {Eur. J. Oper. Res.},
+  journal   = {European Journal of Operational Research},
   volume    = {256},
   number    = {2},
   pages     = {333--348},
   year      = {2017},
-  url       = {https://doi.org/10.1016/j.ejor.2016.06.048},
-  doi       = {10.1016/j.ejor.2016.06.048},
-  timestamp = {Fri, 21 Feb 2020 13:19:35 +0100},
-  biburl    = {https://dblp.org/rec/journals/eor/LjubicMZ17.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  doi       = {10.1016/j.ejor.2016.06.048}
 }
 ```
+{% endraw %}

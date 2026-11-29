@@ -1,44 +1,29 @@
 ---
-title: "An Evolutionary Algorithm with Stochastic Hill-Climbing for the Edge-Biconnectivity Augmentation Problem"
+title: "An evolutionary algorithm with stochastic hill-climbing for the edge-biconnectivity augmentation problem"
 collection: publications
 type: refereedconf
-author: "I. Ljubić, and G. R. Raidl"
+author: "I. Ljubić, G. R. Raidl"
 permalink: /publication/2001-01-01-an-evolutionary-algorithm-with-stochastic-hill-climbing-for-the-edge-biconnectivity-augmentation-problem
-date: 2001-01-01
-venue: "EvoWorkshops, Volume 2037 of Springer Lecture Notes in Computer Science, pp. 20-29"
-paperurl: "http://www.springerlink.com/content/5puq7p5x7893nw27/"
+date: 2001-12-29
+venue: "Applications of Evolutionary Computing (EvoWorkshops 2001), Lecture Notes in Computer Science 2037, pp. 20–29"
 ---
 
 [View paper here](http://www.springerlink.com/content/5puq7p5x7893nw27/)
 
-### Bibtex:
+[BibTeX](/files/bibtex/Ljubic2001an.bib)
 
+### BibTeX
+
+{% raw %}
 ```
-@inproceedings{DBLP:conf/evoW/LjubicR01,
-  author    = {Ivana Ljubic and
-               G{\"{u}}nther R. Raidl},
-  editor    = {Egbert J. W. Boers and
-               Jens Gottlieb and
-               Pier Luca Lanzi and
-               Robert E. Smith and
-               Stefano Cagnoni and
-               Emma Hart and
-               G{\"{u}}nther R. Raidl and
-               H. Tijink},
-  title     = {An Evolutionary Algorithm with Stochastic Hill-Climbing for the Edge-Biconnectivity
-               Augmentation Problem},
-  booktitle = {Applications of Evolutionary Computing, EvoWorkshops 2001: EvoCOP,
-               EvoFlight, EvoIASP, EvoLearn, and EvoSTIM, Como, Italy, April 18-20,
-               2001, Proceedings},
+@inproceedings{Ljubic2001an,
+  author    = {Ljubi\'c, Ivana and Raidl, G{\"u}nther R.},
+  title     = {An evolutionary algorithm with stochastic hill-climbing for the edge-biconnectivity augmentation problem},
+  booktitle = {Applications of Evolutionary Computing (EvoWorkshops 2001)},
   series    = {Lecture Notes in Computer Science},
   volume    = {2037},
   pages     = {20--29},
-  publisher = {Springer},
-  year      = {2001},
-  url       = {https://doi.org/10.1007/3-540-45365-2\_3},
-  doi       = {10.1007/3-540-45365-2\_3},
-  timestamp = {Sun, 02 Jun 2019 21:25:13 +0200},
-  biburl    = {https://dblp.org/rec/conf/evoW/LjubicR01.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  year      = {2001}
 }
 ```
+{% endraw %}

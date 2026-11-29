@@ -1,40 +1,29 @@
 ---
-title: "A Memetic Algorithm for Vertex-Biconnectivity Augmentation"
+title: "A memetic algorithm for vertex-biconnectivity augmentation"
 collection: publications
 type: refereedconf
-author: "S. Kersting, G. R. Raidl, and I. Ljubić"
+author: "S. Kersting, G. R. Raidl, I. Ljubić"
 permalink: /publication/2002-01-01-a-memetic-algorithm-for-vertex-biconnectivity-augmentation
-date: 2002-01-01
-venue: "EvoWorkshops, Volume 2279 of Springer Lecture Notes in Computer Science, pp. 102-111"
-paperurl: "http://www.springerlink.com/content/nd1d30bt6j2uglgh/"
+date: 2002-12-29
+venue: "Applications of Evolutionary Computing (EvoWorkshops 2002), Lecture Notes in Computer Science 2279, pp. 102–111"
 ---
 
 [View paper here](http://www.springerlink.com/content/nd1d30bt6j2uglgh/)
 
-### Bibtex:
+[BibTeX](/files/bibtex/Kersting2002a.bib)
 
+### BibTeX
+
+{% raw %}
 ```
-@inproceedings{DBLP:conf/evoW/KerstingRL02,
-  author    = {Sandor Kersting and
-               G{\"{u}}nther R. Raidl and
-               Ivana Ljubic},
-  editor    = {Stefano Cagnoni and
-               Jens Gottlieb and
-               Emma Hart and
-               Martin Middendorf and
-               G{\"{u}}nther R. Raidl},
-  title     = {A Memetic Algorithm for Vertex-Biconnectivity Augmentation},
-  booktitle = {Applications of Evolutionary Computing, EvoWorkshops 2002: EvoCOP,
-               EvoIASP, EvoSTIM/EvoPLAN, Kinsale, Ireland, April 3-4, 2002, Proceedings},
+@inproceedings{Kersting2002a,
+  author    = {Kersting, Sandor and Raidl, G{\"u}nther R. and Ljubi\'c, Ivana},
+  title     = {A memetic algorithm for vertex-biconnectivity augmentation},
+  booktitle = {Applications of Evolutionary Computing (EvoWorkshops 2002)},
   series    = {Lecture Notes in Computer Science},
   volume    = {2279},
   pages     = {102--111},
-  publisher = {Springer},
-  year      = {2002},
-  url       = {https://doi.org/10.1007/3-540-46004-7\_11},
-  doi       = {10.1007/3-540-46004-7\_11},
-  timestamp = {Tue, 14 May 2019 10:00:37 +0200},
-  biburl    = {https://dblp.org/rec/conf/evoW/KerstingRL02.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  year      = {2002}
 }
 ```
+{% endraw %}

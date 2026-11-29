@@ -1,36 +1,33 @@
 ---
-title: "Solving Minimum-Cost Shared Arborescence Problems"
+title: "Solving minimum-cost shared arborescence problems"
 collection: publications
 type: journal
-author: "E. Alvarez-Miranda, I. Ljubić, M. Luipersbeck, M. Sinnl"
+author: "E. Álvarez-Miranda, I. Ljubić, M. Luipersbeck, M. Sinnl"
 permalink: /publication/2017-01-01-solving-minimum-cost-shared-arborescence-problems
-date: 2017-01-01
-venue: "Eur. J. Oper. Res. 258(3): 887-901"
-paperurl: "http://www.sciencedirect.com/science/article/pii/S0377221716309109"
+date: 2017-12-26
+venue: "European Journal of Operational Research 258(3): 887–901"
+doi: "10.1016/j.ejor.2016.11.004"
 ---
+
+[View paper (DOI)](https://doi.org/10.1016/j.ejor.2016.11.004)
 
 [View paper here](http://www.sciencedirect.com/science/article/pii/S0377221716309109)
 
-[Download paper here]({{site.url}}/docs/publications/MKLSTP-main.pdf)
+[BibTeX](/files/bibtex/AlvarezMiranda2017solving.bib)
 
-### Bibtex:
+### BibTeX
 
+{% raw %}
 ```
-@article{DBLP:journals/eor/Alvarez-Miranda17,
-  author    = {Eduardo {\'{A}}lvarez{-}Miranda and
-               Ivana Ljubic and
-               Martin Luipersbeck and
-               Markus Sinnl},
+@article{AlvarezMiranda2017solving,
+  author    = {{\'A}lvarez-Miranda, Eduardo and Ljubi\'c, Ivana and Luipersbeck, Martin and Sinnl, Markus},
   title     = {Solving minimum-cost shared arborescence problems},
-  journal   = {Eur. J. Oper. Res.},
+  journal   = {European Journal of Operational Research},
   volume    = {258},
   number    = {3},
   pages     = {887--901},
   year      = {2017},
-  url       = {https://doi.org/10.1016/j.ejor.2016.11.004},
-  doi       = {10.1016/j.ejor.2016.11.004},
-  timestamp = {Fri, 21 Feb 2020 13:18:56 +0100},
-  biburl    = {https://dblp.org/rec/journals/eor/Alvarez-Miranda17.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  doi       = {10.1016/j.ejor.2016.11.004}
 }
 ```
+{% endraw %}

@@ -1,8 +1,8 @@
 ---
 title: "Branch-and-Cut Solvers for Mixed-Integer Bilevel Linear Programs"
 collection: talks
-category: "Talk"
-type: "othertalk"
+category: "Invited Tutorial"
+type: "tutorial"
 permalink: /talks/2020-10-12-branch-and-cut-solvers-for-mixed-integer-bilevel-linear-programs
 venue: "Autumn School on Bilevel Optimization"
 date: 2020-10-12

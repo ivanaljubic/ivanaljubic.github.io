@@ -1,13 +1,26 @@
 ---
-title: "The Generalized Regenerator Location Problem"
+title: "The generalized regenerator location problem"
 collection: publications
 type: refereedconf
 author: "S. Chen, I. Ljubić, S. Raghavan"
 permalink: /publication/2009-01-01-the-generalized-regenerator-location-problem
-date: 2009-01-01
-venue: "INOC"
+date: 2009-12-29
+venue: "International Network Optimization Conference (INOC 2009)"
 ---
 
-More details about the conference can be found [here](http://www.di.unipi.it/INOC2009)
+[here](http://www.di.unipi.it/INOC2009)
 
-[Download paper here]({{site.url}}/docs/publications/INOC2009ChenLjubićRaghavan.pdf)
+[BibTeX](/files/bibtex/Chen2009the.bib)
+
+### BibTeX
+
+{% raw %}
+```
+@inproceedings{Chen2009the,
+  author    = {Chen, Si and Ljubi\'c, Ivana and Raghavan, S.},
+  title     = {The generalized regenerator location problem},
+  booktitle = {International Network Optimization Conference (INOC 2009)},
+  year      = {2009}
+}
+```
+{% endraw %}

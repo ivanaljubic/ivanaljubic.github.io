@@ -4,33 +4,31 @@ collection: publications
 type: journal
 author: "F. Furini, I. Ljubić, P. San Segundo, Y. Zhao"
 permalink: /publication/2021-01-01-a-branch-and-cut-algorithm-for-the-edge-interdiction-clique-problem
-date: 2021-01-01
-venue: "Eur. J. Oper. Res. 294(1): 54-69"
-paperurl: "https://doi.org/10.1016/j.ejor.2021.01.030"
+date: 2021-12-30
+venue: "European Journal of Operational Research 294(1): 54–69"
+paperurl: "http://www.optimization-online.org/DB_HTML/2020/08/7975.html"
+doi: "10.1016/j.ejor.2021.01.030"
 ---
 
-[View paper here](https://doi.org/10.1016/j.ejor.2021.01.030)
+[View paper (DOI)](https://doi.org/10.1016/j.ejor.2021.01.030)
 
-[Download paper here](http://www.optimization-online.org/DB_HTML/2020/08/7975.html)
+[Preprint](http://www.optimization-online.org/DB_HTML/2020/08/7975.html)
 
-### Bibtex:
+[BibTeX](/files/bibtex/Furini2021a.bib)
 
+### BibTeX
+
+{% raw %}
 ```
-@article{DBLP:journals/eor/FuriniLSZ21,
-  author    = {Fabio Furini and
-               Ivana Ljubic and
-               Pablo San Segundo and
-               Yanlu Zhao},
+@article{Furini2021a,
+  author    = {Furini, Fabio and Ljubi\'c, Ivana and San Segundo, Pablo and Zhao, Yanlu},
   title     = {A branch-and-cut algorithm for the Edge Interdiction Clique Problem},
-  journal   = {Eur. J. Oper. Res.},
+  journal   = {European Journal of Operational Research},
   volume    = {294},
   number    = {1},
   pages     = {54--69},
   year      = {2021},
-  url       = {https://doi.org/10.1016/j.ejor.2021.01.030},
-  doi       = {10.1016/j.ejor.2021.01.030},
-  timestamp = {Tue, 01 Jun 2021 08:36:27 +0200},
-  biburl    = {https://dblp.org/rec/journals/eor/FuriniLSZ21.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  doi       = {10.1016/j.ejor.2021.01.030}
 }
 ```
+{% endraw %}

@@ -1,34 +1,27 @@
 ---
-title: "Obtaining optimal k-cardinality trees fast"
+title: "Obtaining Optimal k-Cardinality Trees Fast"
 collection: publications
 type: journal
-author: "M. Chimani, M. Kandyba, I. Ljubić, and P. Mutzel"
+author: "M. Chimani, M. Kandyba, I. Ljubić, P. Mutzel"
 permalink: /publication/2009-01-01-obtaining-optimal-k-cardinality-trees-fast
-date: 2009-01-01
-venue: "ACM J. Exp. Algorithmics 14"
-paperurl: "http://portal.acm.org/citation.cfm?id=1498698.1537600&coll=ACM&dl=ACM&CFID=70808892&CFTOKEN=62583844"
+date: 2009-12-30
+venue: "ACM Journal of Experimental Algorithmics 14"
 ---
 
 [View paper here](http://portal.acm.org/citation.cfm?id=1498698.1537600&coll=ACM&dl=ACM&CFID=70808892&CFTOKEN=62583844)
 
-[Download paper here]({{site.url}}/docs/publications/kCardinalityTrees_JEA.pdf)
+[BibTeX](/files/bibtex/Chimani2009obtaining.bib)
 
-### Bibtex:
+### BibTeX
 
+{% raw %}
 ```
-@article{DBLP:journals/jea/ChimaniKLM09,
-  author    = {Markus Chimani and
-               Maria Kandyba and
-               Ivana Ljubic and
-               Petra Mutzel},
-  title     = {Obtaining optimal \emph{k}-cardinality trees fast},
-  journal   = { {ACM} J. Exp. Algorithmics},
+@article{Chimani2009obtaining,
+  author    = {Chimani, Markus and Kandyba, Maria and Ljubi\'c, Ivana and Mutzel, Petra},
+  title     = {Obtaining Optimal k-Cardinality Trees Fast},
+  journal   = {ACM Journal of Experimental Algorithmics},
   volume    = {14},
-  year      = {2009},
-  url       = {https://doi.org/10.1145/1498698.1537600},
-  doi       = {10.1145/1498698.1537600},
-  timestamp = {Tue, 29 Dec 2020 18:20:59 +0100},
-  biburl    = {https://dblp.org/rec/journals/jea/ChimaniKLM09.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  year      = {2009}
 }
 ```
+{% endraw %}

@@ -1,29 +1,31 @@
 ---
-title: "Benders Decomposition for the Discrete Ordered Median Problem"
+title: "Benders decomposition for the discrete ordered median problem"
 collection: publications
 type: journal
-author: "I. Ljubić, M.A. Pozo, J. Puerto, A. Torrejon"
+author: "I. Ljubić, M. A. Pozo, J. Puerto, A. Torrejón"
 permalink: /publication/2024-01-15-DOMP-Benders
-date: 2024-01-15
-venue: "European Journal of Operational Research, Volume 317, Issue 3, Pages 858-874"
-paperurl: "https://doi.org/10.1016/j.ejor.2024.04.030"
+date: 2024-12-26
+venue: "European Journal of Operational Research 317(3): 858–874"
+doi: "10.1016/j.ejor.2024.04.030"
 ---
 
-[View paper here](https://doi.org/10.1016/j.ejor.2024.04.030)
+[View paper (DOI)](https://doi.org/10.1016/j.ejor.2024.04.030)
 
-[Download paper here](/docs/publications/DOMP-Benders.pdf)
+[BibTeX](/files/bibtex/Ljubic2024benders.bib)
 
-### Bibtex:
+### BibTeX
 
+{% raw %}
 ```
-@article{LJUBIC2024,
-author = {Ivana Ljubi\'c and Miguel A. Pozo and Justo Puerto and Alberto Torrej\'on},
-title = {Benders decomposition for the discrete ordered median problem},
-journal = {European Journal of Operational Research},
-year = {2024},
-volume = {317},
-number = {3},
-pages = {858-874},
-doi = {https://doi.org/10.1016/j.ejor.2024.04.030}
+@article{Ljubic2024benders,
+  author    = {Ljubi\'c, Ivana and Pozo, Miguel A. and Puerto, Justo and Torrej{\'o}n, Alberto},
+  title     = {Benders decomposition for the discrete ordered median problem},
+  journal   = {European Journal of Operational Research},
+  volume    = {317},
+  number    = {3},
+  pages     = {858--874},
+  year      = {2024},
+  doi       = {10.1016/j.ejor.2024.04.030}
 }
 ```
+{% endraw %}

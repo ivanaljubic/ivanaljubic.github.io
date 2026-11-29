@@ -1,33 +1,32 @@
 ---
-title: "Combinatorial Optimization (7th International Symposium, ISCO 2022)"
+title: "Combinatorial Optimization: 7th International Symposium, ISCO 2022, Revised Selected Papers"
 collection: publications
 type: editedbook
-author: "Editors: I. Ljubić, F. Barahona, S.S. Dey, A.R. Mahjoub, Springer"
+author: "I. Ljubić, F. Barahona, S. S. Dey, A. R. Mahjoub (eds.)"
 permalink: /publication/2022-01-01-Combinatorial-Optimization
-date: 2022-01-01
-paperurl: "https://link.springer.com/book/10.1007/978-3-031-18530-4"
+date: 2022-12-23
+venue: "Lecture Notes in Computer Science 13526, Springer"
+doi: "10.1007/978-3-031-18530-4"
 ---
+
+[View paper (DOI)](https://doi.org/10.1007/978-3-031-18530-4)
 
 [View book here](https://link.springer.com/book/10.1007/978-3-031-18530-4)
 
+[BibTeX](/files/bibtex/Ljubic2022combinatorial.bib)
 
-### Bibtex:
+### BibTeX
 
+{% raw %}
 ```
-@proceedings{DBLP:conf/iscopt/2022,
-  editor       = {Ivana Ljubic and
-                  Francisco Barahona and
-                  Santanu S. Dey and
-                  Ali Ridha Mahjoub},
-  title        = {Combinatorial Optimization - 7th International Symposium, {ISCO} 2022,
-                  Virtual Event, May 18-20, 2022, Revised Selected Papers},
-  series       = {Lecture Notes in Computer Science},
-  volume       = {13526},
-  publisher    = {Springer},
-  year         = {2022},
-  url          = {https://doi.org/10.1007/978-3-031-18530-4},
-  doi          = {10.1007/978-3-031-18530-4},
-  isbn         = {978-3-031-18529-8}
+@book{Ljubic2022combinatorial,
+  editor    = {Ivana Ljubi\'c and Francisco Barahona and Santanu S. Dey and A. Ridha Mahjoub},
+  title     = {Combinatorial Optimization: 7th International Symposium, ISCO 2022, Revised Selected Papers},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {13526},
+  publisher = {Springer},
+  year      = {2022},
+  doi       = {10.1007/978-3-031-18530-4}
 }
-
 ```
+{% endraw %}

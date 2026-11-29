@@ -1,0 +1,186 @@
+/* ==========================================================================
+   Custom styling — matches the colours and typography of the CV
+   (petrol blue accent, Source Sans, uppercase section headings with a rule)
+   ========================================================================== */
+
+/* --- masthead ----------------------------------------------------------- */
+.masthead {
+  border-bottom: 2px solid $primary-color;
+
+  .masthead__menu-item--lg a {
+    color: $primary-color;
+    font-family: $serif-display;
+    font-size: 1.35em;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+  .masthead__menu-item a {
+    color: $muted;
+    font-weight: 600;
+    &:hover { color: $accent-warm; }
+  }
+}
+
+/* --- links -------------------------------------------------------------- */
+a {
+  text-decoration: none;
+  &:hover { text-decoration: underline; }
+}
+.page__content a:not(.btn) {
+  color: $primary-color;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(0, 84, 122, 0.25);
+  &:hover { color: $accent-warm; border-bottom-color: $accent-warm; text-decoration: none; }
+}
+
+/* --- headings ----------------------------------------------------------- */
+.page__title {
+  color: $primary-color;
+  font-family: $serif-display;
+  font-weight: 700;
+  font-size: 2.3em;
+  margin-bottom: 0.5em;
+}
+
+.page__content, .archive {
+  h2 {
+    margin-top: 2em;
+    padding-bottom: 0.2em;
+    border-bottom: 1px solid mix(#fff, $primary-color, 60%);
+    color: $primary-color;
+    font-size: 1.05em;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    position: relative;
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0; bottom: -1px;
+      width: 3.2em; height: 3px;
+      background: $accent-warm;
+    }
+  }
+  h3 {
+    color: mix(#000, $primary-color, 15%);
+    font-family: $serif-display;
+    font-weight: 600;
+    font-size: 1.15em;
+  }
+}
+
+/* --- sidebar / author profile ------------------------------------------- */
+.author__avatar img {
+  border: 2px solid $primary-color !important;
+  padding: 3px !important;
+}
+.author__name {
+  color: $primary-color;
+  font-family: $serif-display;
+  font-weight: 700;
+  font-size: 1.15em;
+}
+.author__bio {
+  color: $muted;
+}
+.author__urls {
+  li { color: $muted; }
+  a:hover { color: $accent-warm; }
+}
+
+/* --- research-interest tags (home page) --------------------------------- */
+.tags {
+  margin: 0.6em 0 1.4em 0;
+  &--top { margin: 0 0 0.9em 0; }
+  line-height: 2.1;
+}
+.tag {
+  display: inline-block;
+  margin: 0 0.35em 0.2em 0;
+  padding: 0.05em 0.6em;
+  border-radius: 3px;
+  background: $accent-light;
+  color: mix(#000, $primary-color, 20%);
+  font-size: 0.8em;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* --- book box (home page) ------------------------------------------------ */
+.bookbox {
+  display: flex;
+  gap: 1.3em;
+  align-items: flex-start;
+  margin: 1.8em 0 !important;
+  padding: 1.1em 1.3em;
+  border-left: 4px solid $accent-warm;
+  background: linear-gradient(135deg, mix(#fff, $accent-light, 40%), mix(#fff, $accent-warm-light, 55%));
+  border-radius: 3px;
+
+  img {
+    width: 140px;
+    min-width: 140px;
+    border: 1px solid #c8d4da;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  }
+  p { margin: 0 0 0.5em 0 !important; font-size: 0.95em; }
+  .bookbox__legal { font-size: 0.8em; color: $muted; }
+
+  @media (max-width: 600px) {
+    flex-direction: column;
+    img { width: 110px; min-width: 110px; }
+  }
+}
+
+/* --- list pages: publications, talks, projects --------------------------- */
+.list__item .archive__item-title,
+.archive__item-title a { text-decoration: none !important; }
+.archive__item-title a:hover { text-decoration: underline !important; }
+.page__content .archive__item-title {
+  margin-top: 0.9em;
+  margin-bottom: 0.1em;
+  font-size: 1em;
+  font-weight: 600;
+  line-height: 1.35;
+  a { color: $primary-color; }
+}
+.archive__item-excerpt,
+.archive__item .page__meta {
+  color: $muted;
+  font-size: 0.85em;
+  margin-top: 0;
+}
+.archive__item b { color: $muted !important; font-weight: 600; }
+.archive__item .page__meta { color: $accent-warm; font-weight: 600; }
+
+/* --- news list on the home page ----------------------------------------- */
+.page__content .news ul {
+  list-style: none;
+  padding-left: 0;
+  li {
+    position: relative;
+    padding-left: 1.1em;
+    margin-bottom: 0.7em;
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 0.55em;
+      width: 0.45em; height: 0.45em;
+      border-radius: 50%;
+      background: $accent-warm;
+    }
+    > strong:first-child { color: $accent-warm; font-family: $serif-display; }
+  }
+}
+
+/* --- footer ------------------------------------------------------------- */
+.page__footer {
+  background: mix(#fff, $accent-light, 40%);
+  color: $muted;
+  a { color: $primary-color; }
+}
+
+/* --- small touches ------------------------------------------------------ */
+::selection { background: $accent-warm-light; }
+.page__content blockquote { border-left: 4px solid $accent-teal; color: $muted; }
+.page__content table thead th { background: mix(#fff, $accent-light, 50%); color: $primary-color; }

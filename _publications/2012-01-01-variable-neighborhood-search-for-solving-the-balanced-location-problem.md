@@ -4,29 +4,30 @@ collection: publications
 type: refereedconf
 author: "J. Kratica, M. Leitner, I. Ljubić"
 permalink: /publication/2012-01-01-variable-neighborhood-search-for-solving-the-balanced-location-problem
-date: 2012-01-01
-venue: "EUROmC XXVIII VNS, Volume 39 of Electronic Notes in Discrete Mathematics, pp. 21-28"
-paperurl: "http://www.sciencedirect.com/science/article/pii/S1571065312000054"
+date: 2012-12-29
+venue: "EURO Mini Conference XXVIII on Variable Neighbourhood Search, Electronic Notes in Discrete Mathematics 39, pp. 21–28"
+doi: "10.1016/j.endm.2012.10.004"
 ---
+
+[View paper (DOI)](https://doi.org/10.1016/j.endm.2012.10.004)
 
 [View paper here](http://www.sciencedirect.com/science/article/pii/S1571065312000054)
 
-### Bibtex:
+[BibTeX](/files/bibtex/Kratica2012variable.bib)
 
+### BibTeX
+
+{% raw %}
 ```
-@article{DBLP:journals/endm/KraticaLL12,
-  author    = {Jozef Kratica and
-               Markus Leitner and
-               Ivana Ljubic},
+@inproceedings{Kratica2012variable,
+  author    = {Kratica, Jozef and Leitner, Markus and Ljubi\'c, Ivana},
   title     = {Variable Neighborhood Search for Solving the Balanced Location Problem},
-  journal   = {Electron. Notes Discret. Math.},
+  booktitle = {EURO Mini Conference XXVIII on Variable Neighbourhood Search},
+  series    = {Electronic Notes in Discrete Mathematics},
   volume    = {39},
   pages     = {21--28},
   year      = {2012},
-  url       = {https://doi.org/10.1016/j.endm.2012.10.004},
-  doi       = {10.1016/j.endm.2012.10.004},
-  timestamp = {Thu, 20 Feb 2020 15:44:30 +0100},
-  biburl    = {https://dblp.org/rec/journals/endm/KraticaLL12.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  doi       = {10.1016/j.endm.2012.10.004}
 }
 ```
+{% endraw %}

@@ -4,29 +4,28 @@ collection: publications
 type: refereedconf
 author: "A. Tomazic, I. Ljubić"
 permalink: /publication/2008-01-01-a-grasp-algorithm-for-connected-facility-location
-date: 2008-01-01
-venue: "International Symposium on Applications and the Internet, IEEE CS Press, pp. 257-260"
-paperurl: "http://csdl2.computer.org/persagen/DLAbsToc.jsp?resourcePath=/dl/proceedings/&toc=comp/proceedings/saint/2008/3297/00/3297toc.xml&DOI=10.1109/SAINT.2008.64"
+date: 2008-12-29
+venue: "International Symposium on Applications and the Internet (SAINT 2008), pp. 257–260"
+doi: "10.1109/saint.2008.64"
 ---
+
+[View paper (DOI)](https://doi.org/10.1109/saint.2008.64)
 
 [View paper here](http://csdl2.computer.org/persagen/DLAbsToc.jsp?resourcePath=/dl/proceedings/&toc=comp/proceedings/saint/2008/3297/00/3297toc.xml&DOI=10.1109/SAINT.2008.64)
 
-### Bibtex:
+[BibTeX](/files/bibtex/Tomazic2008a.bib)
 
+### BibTeX
+
+{% raw %}
 ```
-@inproceedings{DBLP:conf/saint/TomazicL08,
-  author    = {Alessandro Tomazic and
-               Ivana Ljubic},
-  title     = {A {GRASP} Algorithm for the Connected Facility Location Problem},
-  booktitle = {Proceedings of the 2008 International Symposium on Applications and
-               the Internet, {SAINT} 2008, 28 July - 1 August 2008, Turku, Finland},
+@inproceedings{Tomazic2008a,
+  author    = {Tomazic, Alexander and Ljubi\'c, Ivana},
+  title     = {A GRASP Algorithm for Connected Facility Location},
+  booktitle = {International Symposium on Applications and the Internet (SAINT 2008)},
   pages     = {257--260},
-  publisher = { {IEEE} Computer Society},
   year      = {2008},
-  url       = {https://doi.org/10.1109/SAINT.2008.64},
-  doi       = {10.1109/SAINT.2008.64},
-  timestamp = {Wed, 16 Oct 2019 14:14:52 +0200},
-  biburl    = {https://dblp.org/rec/conf/saint/TomazicL08.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  doi       = {10.1109/saint.2008.64}
 }
 ```
+{% endraw %}

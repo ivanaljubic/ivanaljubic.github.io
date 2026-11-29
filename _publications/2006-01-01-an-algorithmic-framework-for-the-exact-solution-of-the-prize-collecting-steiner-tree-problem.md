@@ -1,39 +1,35 @@
 ---
-title: "An Algorithmic Framework for the Exact Solution of the Prize-Collecting Steiner Tree Problem"
+title: "An algorithmic framework for the exact solution of the prize-collecting steiner tree problem"
 collection: publications
 type: journal
-author: "I. Ljubić, R. Weiskircher, U. Pferschy, G. Klau, P. Mutzel, and M.Fischetti"
+author: "I. Ljubić, R. Weiskircher, U. Pferschy, G. W. Klau, P. Mutzel, M. Fischetti"
 permalink: /publication/2006-01-01-an-algorithmic-framework-for-the-exact-solution-of-the-prize-collecting-steiner-tree-problem
-date: 2006-01-01
-venue: "Math. Program. 105(2-3): 427-449"
-paperurl: "http://www.springerlink.com/content/bv873011l127803u/fulltext.pdf"
+date: 2006-12-30
+venue: "Mathematical Programming 105(2-3): 427–449"
+doi: "10.1007/s10107-005-0660-x"
 ---
+
+[View paper (DOI)](https://doi.org/10.1007/s10107-005-0660-x)
 
 [View paper here](http://www.springerlink.com/content/bv873011l127803u/fulltext.pdf)
 
 [Download paper here](http://www.ads.tuwien.ac.at/publications/bib/pdf/MPB_PCSTP.pdf)
 
-### Bibtex:
+[BibTeX](/files/bibtex/Ljubic2006an.bib)
 
+### BibTeX
+
+{% raw %}
 ```
-@article{DBLP:journals/mp/LjubicWPKMF06,
-  author    = {Ivana Ljubic and
-               Ren{\'{e}} Weiskircher and
-               Ulrich Pferschy and
-               Gunnar W. Klau and
-               Petra Mutzel and
-               Matteo Fischetti},
-  title     = {An Algorithmic Framework for the Exact Solution of the Prize-Collecting
-               Steiner Tree Problem},
-  journal   = {Math. Program.},
+@article{Ljubic2006an,
+  author    = {Ljubi\'c, Ivana and Weiskircher, Ren{\'e} and Pferschy, Ulrich and Klau, Gunnar W. and Mutzel, Petra and Fischetti, Matteo},
+  title     = {An algorithmic framework for the exact solution of the prize-collecting steiner tree problem},
+  journal   = {Mathematical Programming},
   volume    = {105},
   number    = {2-3},
   pages     = {427--449},
   year      = {2006},
-  url       = {https://doi.org/10.1007/s10107-005-0660-x},
-  doi       = {10.1007/s10107-005-0660-x},
-  timestamp = {Wed, 14 Nov 2018 10:49:03 +0100},
-  biburl    = {https://dblp.org/rec/journals/mp/LjubicWPKMF06.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  doi       = {10.1007/s10107-005-0660-x}
 }
 ```
+{% endraw %}

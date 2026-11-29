@@ -1,42 +1,33 @@
 ---
-title: "A partition-based heuristic for the Steiner tree problem in large graphs"
+title: "A Partition-Based Heuristic for the Steiner Tree Problem in Large Graphs"
 collection: publications
 type: refereedconf
-author: "Markus Leitner, Ivana Ljubić, Martin Luipersbeck, Max Resch"
+author: "M. Leitner, I. Ljubić, M. Luipersbeck, M. Resch"
 permalink: /publication/2014-01-01-a-partition-based-heuristic-for-the-steiner-tree-problem-in-large-graphs
-date: 2014-01-01
-venue: "HM 2014, Volume 8457 of Lecture Notes in Computer Science, pp. 56-70"
-paperurl: "http://link.springer.com/chapter/10.1007%2F978-3-319-07644-7_5"
+date: 2014-12-27
+venue: "Hybrid Metaheuristics (HM 2014), Lecture Notes in Computer Science 8457, pp. 56–70"
+doi: "10.1007/978-3-319-07644-7\\_5"
 ---
+
+[View paper (DOI)](https://doi.org/10.1007/978-3-319-07644-7\_5)
 
 [View paper here](http://link.springer.com/chapter/10.1007%2F978-3-319-07644-7_5)
 
-[Download paper here]({{site.url}}/docs/publications/STP-HM.pdf)
+[BibTeX](/files/bibtex/Leitner2014a.bib)
 
-### Bibtex:
+### BibTeX
 
+{% raw %}
 ```
-@inproceedings{DBLP:conf/hm/LeitnerLLR14,
-  author    = {Markus Leitner and
-               Ivana Ljubic and
-               Martin Luipersbeck and
-               Max Resch},
-  editor    = {Maria J. Blesa and
-               Christian Blum and
-               Stefan Vo{\ss}},
-  title     = {A Partition-Based Heuristic for the Steiner Tree Problem in Large
-               Graphs},
-  booktitle = {Hybrid Metaheuristics - 9th International Workshop, {HM} 2014, Hamburg,
-               Germany, June 11-13, 2014. Proceedings},
+@inproceedings{Leitner2014a,
+  author    = {Leitner, Markus and Ljubi\'c, Ivana and Luipersbeck, Martin and Resch, Max},
+  title     = {A Partition-Based Heuristic for the Steiner Tree Problem in Large Graphs},
+  booktitle = {Hybrid Metaheuristics (HM 2014)},
   series    = {Lecture Notes in Computer Science},
   volume    = {8457},
   pages     = {56--70},
-  publisher = {Springer},
   year      = {2014},
-  url       = {https://doi.org/10.1007/978-3-319-07644-7\_5},
-  doi       = {10.1007/978-3-319-07644-7\_5},
-  timestamp = {Sun, 02 Oct 2022 16:02:33 +0200},
-  biburl    = {https://dblp.org/rec/conf/hm/LeitnerLLR14.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  doi       = {10.1007/978-3-319-07644-7\_5}
 }
 ```
+{% endraw %}

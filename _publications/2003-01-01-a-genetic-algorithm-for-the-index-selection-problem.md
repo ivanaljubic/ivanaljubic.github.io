@@ -2,46 +2,28 @@
 title: "A genetic algorithm for the index selection problem"
 collection: publications
 type: refereedconf
-author: "J. Kratica, I. Ljubić, and D. Tosic"
+author: "J. Kratica, I. Ljubić, D. Tošić"
 permalink: /publication/2003-01-01-a-genetic-algorithm-for-the-index-selection-problem
-date: 2003-01-01
-venue: "EvoWorkshops, Volume 2611 of Springer Lecture Notes in Computer Science, pp. 280-290"
-paperurl: "http://www.springerlink.com/content/vt786x7dgcxt3a7l/"
+date: 2003-12-29
+venue: "Applications of Evolutionary Computing (EvoWorkshops 2003), Lecture Notes in Computer Science 2611, pp. 280–290"
 ---
 
 [View paper here](http://www.springerlink.com/content/vt786x7dgcxt3a7l/)
 
-### Bibtex:
+[BibTeX](/files/bibtex/Kratica2003a.bib)
 
+### BibTeX
+
+{% raw %}
 ```
-@inproceedings{DBLP:conf/evoW/KraticaLT03,
-  author    = {Jozef Kratica and
-               Ivana Ljubic and
-               Dusan Tosic},
-  editor    = {G{\"{u}}nther R. Raidl and
-               Jean{-}Arcady Meyer and
-               Martin Middendorf and
-               Stefano Cagnoni and
-               Juan J. Romero Cardalda and
-               David Corne and
-               Jens Gottlieb and
-               Agn{\`{e}}s Guillot and
-               Emma Hart and
-               Colin G. Johnson and
-               Elena Marchiori},
-  title     = {A Genetic Algorithm for the Index Selection Problem},
-  booktitle = {Applications of Evolutionary Computing, EvoWorkshop 2003: EvoBIO,
-               EvoCOP, EvoIASP, EvoMUSART, EvoROB, and EvoSTIM, Essex, UK, April
-               14-16, 2003, Proceedings},
+@inproceedings{Kratica2003a,
+  author    = {Kratica, Jozef and Ljubi\'c, Ivana and To{\v{s}}i{\'c}, Du{\v{s}}an},
+  title     = {A genetic algorithm for the index selection problem},
+  booktitle = {Applications of Evolutionary Computing (EvoWorkshops 2003)},
   series    = {Lecture Notes in Computer Science},
   volume    = {2611},
   pages     = {280--290},
-  publisher = {Springer},
-  year      = {2003},
-  url       = {https://doi.org/10.1007/3-540-36605-9\_26},
-  doi       = {10.1007/3-540-36605-9\_26},
-  timestamp = {Tue, 14 May 2019 10:00:37 +0200},
-  biburl    = {https://dblp.org/rec/conf/evoW/KraticaLT03.bib},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+  year      = {2003}
 }
 ```
+{% endraw %}

@@ -7,10 +7,10 @@
 
 # Site Settings
 locale: "en-US"
-title: "Prof. Ivana LJUBIC"
+title: "Ivana Ljubić"
 title_separator: "-"
-name: &name "Ivana LJUBIC"
-description: &description "Professor at WU Vienna, Austria"
+name: &name "Ivana Ljubić"
+description: &description "Professor of Foundations of Operations Research at WU Vienna, Austria"
 url: "https://ivanaljubic.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl: "" # the subpath of your site, e.g. "/blog"
 repository: "ivanaljubic/ivanaljubic.github.io"
@@ -78,9 +78,9 @@ analytics:
 
 # Site Author
 author:
-  name: "Ivana LJUBIC"
+  name: "Ivana Ljubić"
   avatar: "profile-pic.jpg"
-  bio: "Professor of Foundations of Operations Research at WU Vienna"
+  bio: "Professor of Foundations of Operations Research, WU Vienna"
   location: "Vienna, Austria"
   employer:
   pubmed:

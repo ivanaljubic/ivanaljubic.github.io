@@ -5,60 +5,33 @@ permalink: /talks/
 author_profile: true
 ---
 
+{% include base_path %}
+
 {% if site.talkmap_link == true %}
-
 <p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
 {% endif %}
 
-## Plenary/Keynote Talks
+{% assign sections = "plenarykeynote|Plenary and Keynote Talks;tutorial|Invited Tutorials and Lecture Series;othertalk|Invited Lectures and Seminars;intlpresentation|Presentations at Conferences and Workshops" | split: ";" %}
 
-{% for post in site.talks reversed %}
-{% if post.type == 'plenarykeynote' %}
+{% for s in sections %}
+{% assign parts = s | split: "|" %}
+{% assign items = site.talks | where: "type", parts[0] | sort: "date" | reverse %}
+{% if items.size > 0 %}
+## {{ parts[1] }} ({{ items.size }})
+
+{% for post in items %}
 {% include archive-single-talk.html %}
+{% endfor %}
 {% endif %}
 {% endfor %}
 
-## Other Invited Talks, Seminars and Tutorials
+## Research Stays Abroad (selection)
 
-{% for post in site.talks reversed %}
-{% if post.type == 'othertalk' %}
-{% include archive-single-talk.html %}
-{% endif %}
-{% endfor %}
-
-## Recent Presentations at International Conferences
-
-{% for post in site.talks reversed %}
-{% if post.type == 'intlpresentation' %}
-{% include archive-single-talk.html %}
-{% endif %}
-{% endfor %}
-
-## Other Visited Events
-
-- 17th Combinatorial Optimisation Workshop, Aussois, France, January 7-11, 2013.
-- 12th Combinatorial Optimisation Workshop, Aussois, France, January 7-11, 2008.
-- 11th Combinatorial Optimisation Workshop, Aussois, France, January 7-12, 2007.
-- 7th Combinatorial Optimisation Workshop, Aussois, France, March 9-15, 2003.
-- International Summer School on Metaheuristics
-- Tenerife (Canary Islands), Spain, March 3-7, 2003.
-
-## Research Visits Abroad
-
-- Visiting Professor at the University Adolfo Ibanez, Santiago, Chile (March 2015)
-- Visiting Professor at the University of Paris, Dauphine (September 2014)
-- Visiting Researcher at the TU Berlin (October 2012 - Mai 2013)
-- Visiting Researcher at the TU Dortmund (April 2012 - September 2012)
-- Visiting Assistant Professor at the University of Maryland (July 2011 - March 2012)
-- Other Research Visits:
-- Optical Access Networks, COGA, TU Berlin (Andreas Bley), Germany, August, 2010
-- The Generalized Regenerator Location Problem, Robert H. Smith School of Business, University of Maryland (S. Raghavan) College Park, MD, May 2010
-- Solving two-stage stochastic Steiner tree problems by two-stage branch-and-cut, Department of Computer Science, TU Dortmund (Petra Mutzel), Dortmund, Germany, April 2010
-- Two-Level Network Design Problems, Department of Statistics and Operations Research, Faculty of Sciences, Centro de Investigação Operacional (Luis Gouveia), Portugal, February 2010
-- Polyhedral Study of the Connected Facility Location Polytope, Department of Computer Science, TU Dortmund (Petra Mutzel), Dortmund, Germany, May 2009
-- The Generalized Regenerator Location Problem, Robert H. Smith School of Business, University of Maryland (S. Raghavan) College Park, MD, October 2008
-- The Regenerator Location Problem, Robert H. Smith School of Business, University of Maryland (S. Raghavan) College Park, MD, April 2008
-- Exact Approaches to Network Design Problems, Department of Computer Science, TU Dortmund (Petra Mutzel), Dortmund, Germany, July 2007
-- k-Cardinality Tree Problems , Department of Computer Science, TU Dortmund (Petra Mutzel), Dortmund, Germany, July 2006
-- An evolutionary approach to the fractional prize-collecting Steiner tree problem, University of La Laguna (Belen Melian), La Laguna, Spain, July & August 2004
+- Institute of Mathematics of the University of Seville (IMUS), Spain — October–November 2023 and October 2022
+- Sapienza University of Rome, Italy — February 2023
+- Universidad Adolfo Ibáñez, Santiago, Chile — February–March 2015
+- LAMSADE, Université Paris Dauphine, France — September 2014
+- COGA, TU Berlin, Germany — October 2012 – May 2013 (APART Fellowship)
+- Faculty of Computer Science, TU Dortmund, Germany — April–September 2012 (APART Fellowship)
+- Robert H. Smith School of Business, University of Maryland, USA — July 2011 – March 2012 (APART Fellowship)
+- Shorter research visits: University of Lisbon (2010, 2012, 2013), TU Berlin (2010), University of Maryland (2008, 2010), TU Dortmund (2006, 2007, 2009, 2010), University of La Laguna (2004)
